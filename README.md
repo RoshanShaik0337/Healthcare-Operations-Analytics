@@ -33,7 +33,7 @@ Designed for clarity, usability, and practical decision-making in a healthcare e
 
 ## 📸 Screenshot
 
-![Dashboard Screenshot](./screenshot.png)  
+![Dashboard Screenshot](./Screenshot.png)  
 *Example view of the Hospital Patient Dashboard showing patient details and visualizations.*
 
 
